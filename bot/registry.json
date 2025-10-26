@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "chatId": 129233099,
+      "username": "silikka",
+      "address": "0x3cbE5dFFf9D873E60033864B2f40C2D35baA35f0"
+    },
+    {
+      "chatId": 8345663818,
+      "username": "thecodecooker",
+      "address": "0x68274A0Bb72Deaae8311743c084668c53369a64A",
+      "withdrawKey": "0xa72d34abaeb77f8fe3e1ec301698c1ea712b3c5720e2d61547ee911a9c316c9c"
+    }
+  ]
+}
